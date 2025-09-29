@@ -1,0 +1,5 @@
+{
+  "name": "AI Product Stylizer",
+  "description": "An application that uses Gemini to restyle a product image based on a reference image's background, lighting, and composition. Users can upload two images, generate a new styled product shot, and view a history of their creations.",
+  "requestFramePermissions": []
+}
